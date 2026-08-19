@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the repository and the associated manuscript."
+title: "Reproducibility package: Strong within-context but weak cross-context conservation of stress-associated extracellular-vesicle RNA"
+type: software
+authors:
+  - family-names: "Kovalchuk"
+    given-names: "Igor"
+version: 1.0.0
+date-released: 2026-08-19
+repository-code: "REPLACE_WITH_GITHUB_REPOSITORY_URL"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Strong within-context but weak cross-context conservation of stress-associated extracellular-vesicle RNA"
+  authors:
+    - family-names: "Kovalchuk"
+      given-names: "Igor"
+  notes: "Manuscript submitted to the Journal of Extracellular Vesicles; update this block after publication."

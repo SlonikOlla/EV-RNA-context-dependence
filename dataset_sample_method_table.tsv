@@ -1,0 +1,9 @@
+accession	role	species	cell_or_sample_source	perturbation_or_comparison	EV_or_sample_layer	RNA_platform	design_summary	reason_for_inclusion
+GSE180708	primary	human	THP-1-derived macrophage	LPS priming; inflammasome/TLR activators	10K and SEC EV fractions	EV RNA-seq	multiple contrasts; batch-adjusted module scores	Defines reproducible macrophage inflammatory EV-RNA state
+GSE180707	primary	human	recipient THP-1 macrophage model	exposure to EVs from GSE180708 conditions	recipient cells, not EV cargo	RNA-seq	recipient genotype and EV condition contrasts	Tests transcriptional response to inflammatory EV preparations
+GSE139932	primary	human	pancreatic islets	IL-1β + IFN-γ	islet EVs	paired EV long RNA and small RNA	5 paired long-RNA donors; 10 paired small-RNA donors	Tests cytokine-stressed endocrine EV cargo
+GSE162958	primary	mouse	bone-marrow-derived macrophages	high glucose vs low glucose	macrophage EVs	EV miRNA	4 vs 4 EV miRNA comparison	Tests metabolic/high-glucose EV miRNA cargo
+GSE162961	primary	mouse	recipient macrophages	exposure to high-glucose vs low-glucose EVs	recipient cells, not EV cargo	RNA-seq	recipient transcriptome module analysis	Tests downstream effects of metabolic EVs
+GSE218929	supportive	human	urinary EVs from T2D subjects	diabetic nephropathy vs T2D without nephropathy	urinary EVs	whole-transcriptome array	12 vs 12; QC-adjusted gene and module analyses	Human disease context; supportive, not discovery-level
+GSE311038	supportive/limitation	human	endothelial cells	replicative senescence	cellular RNA and EV RNA	RNA-seq	EV layer sparse; no robust FDR validation	Demonstrates technical sparsity limitation for some public EV RNA datasets
+GSE128927	exploratory only / excluded from primary claims	human	prostate stromal cells	bleomycin-associated senescence	EV small RNA	small RNA-seq	3 vs 3; sequence-collapsed exploratory analysis	Associated article retracted in 2026; do not use as primary evidence

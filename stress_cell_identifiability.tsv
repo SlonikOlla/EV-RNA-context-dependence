@@ -1,0 +1,3 @@
+analysis_layer	n_dataset_rows	n_cell_systems	n_perturbations	cell_systems_with_multiple_perturbations	perturbations_seen_in_multiple_cell_systems	fully_crossed_stress_x_cell_design
+functional modules	3	3	3	0	0	False
+miRNA	3	3	3	0	0	False

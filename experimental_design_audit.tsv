@@ -1,0 +1,7 @@
+dataset	species	cell_system	perturbation	measurement	analysis_layer
+GSE128927	human	senescence model	senescence	EV small RNA	miRNA
+GSE139932	human	pancreatic islet	cytokine exposure	EV small RNA	miRNA
+GSE162958	mouse	macrophage	high glucose	EV small RNA	miRNA
+GSE180708	human	macrophage	inflammatory stimulation	EV RNA	functional modules
+GSE139932	human	pancreatic islet	cytokine exposure	EV long RNA	functional modules
+GSE162961	mouse	macrophage recipient	high-glucose EV exposure	recipient transcriptome	functional modules

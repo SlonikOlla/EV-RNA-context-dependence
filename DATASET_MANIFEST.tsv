@@ -1,0 +1,8 @@
+accession	role	species	source	perturbation_or_comparison	molecular_layer	use_in_study
+GSE180708	primary	human	THP-1-derived macrophage EVs	LPS/inflammasome/TLR stimuli	EV RNA-seq	within-context reproducibility
+GSE180707	primary	human	recipient macrophages	exposure to GSE180708 EV preparations	recipient-cell RNA-seq	recipient response
+GSE139932	primary	human	pancreatic islet EVs	IL-1beta + IFN-gamma	paired EV long/small RNA	cytokine-stress EV cargo
+GSE162958	primary	mouse	macrophage EVs	high vs low glucose	EV miRNA	metabolic-stress EV cargo
+GSE162961	primary/supportive	mouse	recipient macrophages	high-glucose vs low-glucose EV exposure	recipient-cell RNA-seq	recipient response
+GSE218929	supportive	human	urinary EVs	diabetic nephropathy vs T2D without nephropathy	whole-transcriptome array	human disease context
+GSE311038	supportive/limitation	human	endothelial-cell EVs	replicative senescence	EV RNA-seq	technical sparsity limitation

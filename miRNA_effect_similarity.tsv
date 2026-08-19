@@ -1,0 +1,4 @@
+system_A	system_B	n_shared_miRNAs	pearson_effect_correlation	spearman_effect_correlation	same_direction_fraction
+Senescence	Cytokine_islet	15	0.15115322750777838	0.28571428571428564	0.5333333333333333
+Senescence	High_glucose_macrophage	12	0.34180327093020574	0.18181818181818185	0.16666666666666666
+Cytokine_islet	High_glucose_macrophage	179	-0.01416804831511414	-0.03620404661770552	0.4748603351955307

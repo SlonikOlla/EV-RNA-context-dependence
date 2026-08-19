@@ -1,0 +1,5 @@
+question	answer	reason
+Can stress and cell-of-origin effects be independently estimated?	NO	A crossed design requires the same perturbation in multiple cell types and multiple perturbations within the same cell type at a comparable molecular layer.
+Can we test whether exact miRNA responses recur across available systems?	YES	Effect-vector correlation and directional concordance can be measured for miRNAs shared between datasets.
+Can we compare convergence at functional-module level?	YES_WITH_CAUTION	Module-level comparison reduces feature/platform mismatch, but the datasets still differ in species, cell system and measurement context.
+Can observed between-dataset differences be attributed uniquely to stress identity?	NO	Stress, source cell, species and platform are partly confounded in the current collection.

@@ -1,0 +1,4 @@
+system_A	system_B	n_shared_modules	pearson_effect_correlation	spearman_effect_correlation	same_direction_fraction
+Inflammatory_macrophage_EV	Cytokine_islet_longRNA	5	-0.312352194832504	0.0	0.4
+Inflammatory_macrophage_EV	High_glucose_EV_recipient	5	-0.2377993923784604	0.0	0.0
+Cytokine_islet_longRNA	High_glucose_EV_recipient	8	0.4555568212441032	0.4047619047619048	0.5

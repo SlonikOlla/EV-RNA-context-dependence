@@ -1,0 +1,25 @@
+gene	tier	fraction_pattern	selection_rule	functional_annotation	recommended_use
+CASP4	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	inflammasome/caspase	Primary reference signature for aging/metabolic comparisons
+IFIT2	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	interferon response	Primary reference signature for aging/metabolic comparisons
+IL1A	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	cytokine/SASP	Primary reference signature for aging/metabolic comparisons
+IL1B	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	cytokine/inflammasome/SASP	Primary reference signature for aging/metabolic comparisons
+NFKBIA	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	NF-kB feedback	Primary reference signature for aging/metabolic comparisons
+NLRP3	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	inflammasome	Primary reference signature for aging/metabolic comparisons
+OAS1	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	interferon response	Primary reference signature for aging/metabolic comparisons
+RELB	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	NF-kB	Primary reference signature for aging/metabolic comparisons
+TNFAIP3	Tier A	Core in both 10K and SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in each EV fraction	NF-kB feedback	Primary reference signature for aging/metabolic comparisons
+CCL3	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	chemokine	Secondary/fraction-specific signature
+CCL5	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	chemokine	Secondary/fraction-specific signature
+CXCL1	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	chemokine/SASP	Secondary/fraction-specific signature
+CXCL2	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	chemokine/SASP	Secondary/fraction-specific signature
+CXCL8	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	chemokine/SASP	Secondary/fraction-specific signature
+IFIT3	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	interferon response	Secondary/fraction-specific signature
+IGFBP3	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	SASP	Secondary/fraction-specific signature
+ISG15	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	interferon response	Secondary/fraction-specific signature
+MMP9	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	ECM/SASP	Secondary/fraction-specific signature
+TNF	Tier B-10K	Core in 10K EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in 10K EVs	cytokine	Secondary/fraction-specific signature
+CDKN1A	Tier B-SEC	Core in SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in SEC EVs	senescence-associated	Secondary/fraction-specific signature
+NFKB1	Tier B-SEC	Core in SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in SEC EVs	NF-kB	Secondary/fraction-specific signature
+OAS2	Tier B-SEC	Core in SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in SEC EVs	interferon response	Secondary/fraction-specific signature
+OAS3	Tier B-SEC	Core in SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in SEC EVs	interferon response	Secondary/fraction-specific signature
+STAT1	Tier B-SEC	Core in SEC EVs	FDR<0.05 and upregulated in >=3 of 4 independent core inflammatory stimuli in SEC EVs	interferon response	Secondary/fraction-specific signature

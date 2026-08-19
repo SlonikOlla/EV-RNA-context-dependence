@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+venv/
+.venv/
+raw_data/
+large_intermediate_files/
